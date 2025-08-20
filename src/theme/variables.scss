@@ -1,0 +1,28 @@
+:root {
+  --ion-background-color: #faf8d4;
+
+   /** azul botão **/
+   --ion-color-azul: #7fa9c7;
+   --ion-color-azul-rgb: 127, 169, 199;
+   --ion-color-azul-contrast: #5b3000;
+   --ion-color-azul-contrast-rgb: 91, 48, 0;
+   --ion-color-azul-shade: #5c7a94;
+   --ion-color-azul-tint: #a6c6dd;
+
+   /** verde input **/
+  --ion-color-verde: #8ec46e;
+  --ion-color-verde-rgb: 174, 214, 154;
+  --ion-color-verde-contrast: #000000;
+  --ion-color-verde-contrast-rgb: 0, 0, 0;
+  --ion-color-verde-shade: #6d9854;
+  --ion-color-verde-tint: #aed69a;
+}
+
+.ion-color-azul {
+  --ion-color-base: var(--ion-color-azul);
+  --ion-color-base-rgb: var(--ion-color-azul-rgb);
+  --ion-color-contrast: var(--ion-color-azul-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-azul-contrast-rgb);
+  --ion-color-shade: var(--ion-color-azul-shade);
+  --ion-color-tint: var(--ion-color-azul-tint);
+}
